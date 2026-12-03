@@ -26,3 +26,18 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+/* Aperçu des articles de blog (même rendu que sur svalet.com) */
+.prose-blog { color: #374151; line-height: 1.7; }
+.prose-blog h2 { font-size: 1.4rem; font-weight: 700; color: var(--color-ink); margin: 1.6em 0 0.6em; }
+.prose-blog h3 { font-size: 1.15rem; font-weight: 600; color: var(--color-ink); margin: 1.3em 0 0.5em; }
+.prose-blog p { margin: 0 0 1em; }
+.prose-blog ul { list-style: disc; padding-left: 1.4em; margin: 0 0 1em; }
+.prose-blog ol { list-style: decimal; padding-left: 1.4em; margin: 0 0 1em; }
+.prose-blog li { margin: 0.25em 0; }
+.prose-blog a { color: var(--color-brand); text-decoration: underline; }
+.prose-blog strong { color: var(--color-ink); }
+.prose-blog table { width: 100%; border-collapse: collapse; margin: 0 0 1em; font-size: 0.9rem; }
+.prose-blog th, .prose-blog td { border: 1px solid #e5e7eb; padding: 0.5em 0.75em; text-align: left; }
+.prose-blog th { background: #f9fafb; font-weight: 600; }
+.prose-blog blockquote { border-left: 3px solid var(--color-brand); padding-left: 1em; color: #4b5563; margin: 0 0 1em; }
