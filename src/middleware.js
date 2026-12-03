@@ -5,7 +5,7 @@ const ROLE_COOKIE_NAME = "svalet_admin_role";
 const VALET_COOKIE_NAME = "svalet_valet_token";
 
 // Sections réservées aux admins complets : un manager n'a accès qu'aux réservations, voituriers et avis clients.
-const FULL_ADMIN_PATHS = ["/tarifs", "/promocodes", "/users"];
+const FULL_ADMIN_PATHS = ["/tarifs", "/promocodes", "/users", "/blog"];
 
 export function middleware(request) {
   const { pathname } = request.nextUrl;

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, CalendarClock, CalendarRange, Car, Users, LogOut, Tag, Euro, Star, Package, ShieldAlert, MapPin, ParkingSquare, LayoutGrid, Receipt, Clock, Wallet, Bell, TrendingUp, Menu, X } from "lucide-react";
+import { LayoutDashboard, CalendarClock, CalendarRange, Car, Users, LogOut, Tag, Euro, Star, Package, ShieldAlert, MapPin, ParkingSquare, LayoutGrid, Receipt, Clock, Wallet, Bell, TrendingUp, Newspaper, Menu, X } from "lucide-react";
 import { logoutAction } from "./actions";
 
 const links = [
@@ -23,6 +23,7 @@ const links = [
   { href: "/slots", label: "Slots", icon: LayoutGrid, fullAdminOnly: true },
   { href: "/parking-occupation", label: "Occupation parkings", icon: ParkingSquare, fullAdminOnly: true },
   { href: "/reviews", label: "Avis clients", icon: Star },
+  { href: "/blog", label: "Blog", icon: Newspaper, fullAdminOnly: true },
   { href: "/users", label: "Utilisateurs", icon: Users, fullAdminOnly: true },
   { href: "/securite", label: "Sécurité", icon: ShieldAlert, fullAdminOnly: true },
 ];
